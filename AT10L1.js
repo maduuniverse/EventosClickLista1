@@ -1,0 +1,4 @@
+function fantasma(){
+    alert("BOO!")
+}
+
